@@ -14,7 +14,7 @@
 
 Olá, eu sou o **Kelvin**. Sou **Desenvolvedor Web e Analista de Dados**, trabalho com **automações e IA**, em Mogi das Cruzes (SP), pela **Efeito Code**. Também construo apps nativos para macOS e plugins de servidor.
 
-- 💼 **Diretor de Marketing e Desenvolvimento** na Efeito Code desde 2019
+- 💼 **Head de Marketing e Desenvolvimento** na Efeito Code desde 2019
 - 💼 Antes: Gerente de Tecnologia e Marketing (Autenticatto), Analista de Sistemas Pleno (Gimba) e Marketing (Agência FWD)
 - 🎓 Cursando **Tecnologia em Inteligência Artificial** no Centro Universitário Braz Cubas (2026–2028)
 - 🎓 Formado em **Sistemas para Internet** (FMU) e **Técnico em Informática** (Senac)
@@ -41,7 +41,7 @@ Conjunto de plugins em C# para servidores de Rust com Carbon: kits, menu do serv
 
 ## Experiência
 
-- **Diretor de Marketing e Desenvolvimento**, Efeito Code (2019 – hoje): integração entre estratégia, tecnologia e negócios, gestão de projetos e soluções digitais.
+- **Head de Marketing e Desenvolvimento**, Efeito Code (2019 – hoje): integração entre estratégia, tecnologia e negócios, gestão de projetos e soluções digitais.
 - **Gerente de Tecnologia e Marketing**, Autenticatto Arquitetura (2024 – 2025): site institucional em WordPress, infraestrutura web, performance e SEO técnico.
 - **Analista de Sistemas Pleno**, Gimba (2020): interfaces responsivas com HTML, CSS, JavaScript e PHP, otimização de desempenho e correção de bugs.
 - **Estagiário de Marketing**, Agência FWD (2018): sites, peças para redes sociais e vídeos com Photoshop, Illustrator, Premiere Pro e After Effects.

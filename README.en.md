@@ -14,7 +14,7 @@
 
 Hi, I'm **Kelvin**. I'm a **Web Developer and Data Analyst** working with **automation and AI** in Mogi das Cruzes, Brazil, at **Efeito Code**. I also build native macOS apps and game server plugins.
 
-- 💼 **Director of Marketing and Development** at Efeito Code since 2019
+- 💼 **Head of Marketing and Development** at Efeito Code since 2019
 - 💼 Before: Technology and Marketing Manager (Autenticatto), Mid-level Systems Analyst (Gimba) and Marketing (Agência FWD)
 - 🎓 Studying **Technology in Artificial Intelligence** at Centro Universitário Braz Cubas (2026–2028)
 - 🎓 Graduate in **Web Systems** (FMU) and **Technical degree in Computing** (Senac)
@@ -41,7 +41,7 @@ A set of C# plugins for Rust servers running Carbon: kits, server menu, URL imag
 
 ## Experience
 
-- **Director of Marketing and Development**, Efeito Code (2019 – present): bridging strategy, technology and business, project management and digital solutions.
+- **Head of Marketing and Development**, Efeito Code (2019 – present): bridging strategy, technology and business, project management and digital solutions.
 - **Technology and Marketing Manager**, Autenticatto Arquitetura (2024 – 2025): WordPress corporate site, web infrastructure, performance and technical SEO.
 - **Mid-level Systems Analyst**, Gimba (2020): responsive interfaces with HTML, CSS, JavaScript and PHP, performance tuning and bug fixing.
 - **Marketing Intern**, Agência FWD (2018): websites, social media assets and videos using Photoshop, Illustrator, Premiere Pro and After Effects.
