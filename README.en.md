@@ -19,7 +19,7 @@ Hi, I'm **Kelvin**. I'm a **Web Developer and Data Analyst** working with **auto
 - 🎓 Studying **Technology in Artificial Intelligence** at Centro Universitário Braz Cubas (2026–2028)
 - 🎓 Graduate in **Web Systems** (FMU) and **Technical degree in Computing** (Senac)
 - 🏅 4 certifications in **AI and Prompt Engineering** (Cruzeiro do Sul Virtual, 2026)
-- 🌎 Advanced English, with a study-abroad program and certificate from **Santa Barbara City College (SBCC)**, California (USA)
+- 🌎 Advanced English, with a study-abroad program and **Kaplan** certificate at **Santa Barbara City College (SBCC)**, California (USA)
 
 ## Featured projects
 
@@ -55,7 +55,7 @@ A set of C# plugins for Rust servers running Carbon: kits, server menu, URL imag
 
 ## Certifications
 
-- **English Proficiency**, Santa Barbara City College (SBCC), Santa Barbara, CA, USA (2014)
+- **English Proficiency**, Kaplan, at the Santa Barbara City College (SBCC) campus, Santa Barbara, CA, USA (2014)
 
 AI and Prompt Engineering, issued by **Cruzeiro do Sul Virtual** in Aug 2026:
 
@@ -71,7 +71,7 @@ AI and Prompt Engineering, issued by **Cruzeiro do Sul Virtual** in Aug 2026:
 ## Languages
 
 - **Portuguese:** native
-- **English:** advanced, with a study-abroad program and proficiency certificate from Santa Barbara City College (SBCC) in Santa Barbara, CA (USA), in 2014
+- **English:** advanced, with a study-abroad program and Kaplan certificate at Santa Barbara City College (SBCC) in Santa Barbara, CA (USA), in 2014
 
 ## Currently working on
 
