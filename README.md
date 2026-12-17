@@ -19,7 +19,7 @@ Olá, eu sou o **Kelvin**. Sou **Desenvolvedor Web e Analista de Dados**, trabal
 - 🎓 Cursando **Tecnologia em Inteligência Artificial** no Centro Universitário Braz Cubas (2026–2028)
 - 🎓 Formado em **Sistemas para Internet** (FMU) e **Técnico em Informática** (Senac)
 - 🏅 4 certificações em **IA e Engenharia de Prompt** (Cruzeiro do Sul Virtual, 2026)
-- 🌎 Inglês avançado
+- 🌎 Inglês avançado, com intercâmbio em Santa Barbara, Califórnia (EUA)
 
 ## Projetos em destaque
 
@@ -51,6 +51,7 @@ Conjunto de plugins em C# para servidores de Rust com Carbon: kits, menu do serv
 - **CST em Inteligência Artificial**, Centro Universitário Braz Cubas (2026 – 2028, cursando)
 - **CST em Sistemas para Internet**, Centro Universitário FMU | FIAM-FAAM (2018 – 2019)
 - **Técnico em Informática**, Senac São Paulo (2015 – 2017)
+- **Intercâmbio, Inglês**, Santa Barbara City College, Santa Barbara, CA, EUA (2014)
 
 ## Certificações
 
@@ -68,7 +69,7 @@ Todas emitidas pela **Cruzeiro do Sul Virtual** em ago/2026:
 ## Idiomas
 
 - **Português:** nativo
-- **Inglês:** avançado
+- **Inglês:** avançado, com intercâmbio no Santa Barbara City College, em Santa Barbara, CA (EUA), em 2014
 
 ## Em andamento
 
