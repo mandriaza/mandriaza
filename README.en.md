@@ -58,6 +58,11 @@ All issued by **Cruzeiro do Sul Virtual** in Aug 2026:
 
 `WordPress` `PHP` `MySQL` `JavaScript` `HTML` `CSS` `Technical SEO` `Web performance` `Data Analytics` `Automation` `Prompt engineering` `Digital marketing` `Project management` `Photoshop` `Illustrator` `Premiere Pro` `After Effects`
 
+## Languages
+
+- **Portuguese:** native
+- **English:** advanced
+
 ## Currently working on
 
 - Studying Artificial Intelligence

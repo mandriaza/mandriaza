@@ -58,6 +58,11 @@ Todas emitidas pela **Cruzeiro do Sul Virtual** em ago/2026:
 
 `WordPress` `PHP` `MySQL` `JavaScript` `HTML` `CSS` `SEO técnico` `Performance web` `Data Analytics` `Automações` `Engenharia de Prompt` `Marketing digital` `Gestão de projetos` `Photoshop` `Illustrator` `Premiere Pro` `After Effects`
 
+## Idiomas
+
+- **Português:** nativo
+- **Inglês:** avançado
+
 ## Em andamento
 
 - Graduação em Inteligência Artificial
