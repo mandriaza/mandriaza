@@ -11,7 +11,7 @@
   <img alt="macOS" src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white">
 </p>
 
-Hi, I'm **Kelvin**. I build software in Mogi das Cruzes, Brazil, at **Efeito Code**: native macOS apps, game server plugins and web systems with data analysis.
+Hi, I'm **Kelvin**. I'm a **Web Developer, Data Analyst and AI Engineer** in Mogi das Cruzes, Brazil, at **Efeito Code**. I also build native macOS apps and game server plugins.
 
 ## Featured projects
 
@@ -21,14 +21,15 @@ Native macOS app that frees up space and keeps your Mac healthy, safely: system 
 ### [BarStats](https://github.com/mandriaza/BarStats)
 CPU, GPU, memory pressure and network monitor for the macOS menu bar, as text or mini gauges. Built with Swift.
 
-### Cobalt Suite (in progress)
-A set of C# plugins for Rust servers running Carbon: kits, server menu, URL image library and HUD, all with in-game interfaces, in Portuguese and English, with server performance in mind. The code is private for now.
+### [Cobalt Suite](https://github.com/mandriaza/cobalt-suite) (in progress)
+A set of C# plugins for Rust servers running Carbon: kits, server menu, URL image library and HUD, all with in-game interfaces, in Portuguese and English, with server performance in mind. The code is private; the showcase is public.
 
 ## Stack
 
-- **Native apps:** Swift
-- **Server plugins:** C# (Carbon / Rust)
-- **Web and data:** PHP, MySQL, JavaScript, data analysis
+- **Web:** PHP, MySQL, JavaScript
+- **Data:** data analysis
+- **AI:** AI engineering
+- **Also:** native Swift apps and C# server plugins (Carbon / Rust)
 
 ## Currently working on
 

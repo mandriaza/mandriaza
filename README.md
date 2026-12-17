@@ -11,7 +11,7 @@
   <img alt="macOS" src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white">
 </p>
 
-Olá, eu sou o **Kelvin**. Desenvolvo software em Mogi das Cruzes (SP) pela **Efeito Code**: apps nativos para macOS, plugins de servidor e sistemas web com análise de dados.
+Olá, eu sou o **Kelvin**. Sou **Desenvolvedor Web, Analista de Dados e Engenheiro de IA**, em Mogi das Cruzes (SP), pela **Efeito Code**. Também construo apps nativos para macOS e plugins de servidor.
 
 ## Projetos em destaque
 
@@ -21,14 +21,15 @@ App nativo para macOS que libera espaço e cuida do Mac com segurança: limpeza 
 ### [BarStats](https://github.com/mandriaza/BarStats)
 Monitor de CPU, GPU, pressão da memória e rede na barra de menus do macOS, em texto ou mini medidores. Feito em Swift.
 
-### Suíte Cobalt (em andamento)
-Conjunto de plugins em C# para servidores de Rust com Carbon: kits, menu do servidor, biblioteca de imagens por URL e HUD, todos com interface própria dentro do jogo, em português e inglês, e com atenção ao desempenho do servidor. O código é privado por enquanto.
+### [Suíte Cobalt](https://github.com/mandriaza/cobalt-suite) (em andamento)
+Conjunto de plugins em C# para servidores de Rust com Carbon: kits, menu do servidor, biblioteca de imagens por URL e HUD, todos com interface própria dentro do jogo, em português e inglês, e com atenção ao desempenho do servidor. O código é privado; a vitrine é pública.
 
 ## Stack
 
-- **Apps nativos:** Swift
-- **Plugins de servidor:** C# (Carbon / Rust)
-- **Web e dados:** PHP, MySQL, JavaScript, análise de dados
+- **Web:** PHP, MySQL, JavaScript
+- **Dados:** análise de dados
+- **IA:** engenharia de IA
+- **Também:** apps nativos em Swift e plugins de servidor em C# (Carbon / Rust)
 
 ## Em andamento
 
