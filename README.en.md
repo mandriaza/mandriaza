@@ -1,15 +1,15 @@
 [Português](README.md) | **English**
 
-<p align="center"><img src="docs/banner-v2.svg" alt="Kelvin Mandriaza"></p>
+<p align="center"><img src="docs/banner-v3.svg" alt="Kelvin Mandriaza"></p>
 
 <p align="center">
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white">
-  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white">
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white">
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
-  <img alt="macOS" src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-1c1b18?logo=swift&logoColor=4cbf03">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-1c1b18?logo=dotnet&logoColor=4cbf03">
+  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-1c1b18?logo=wordpress&logoColor=4cbf03">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-1c1b18?logo=php&logoColor=4cbf03">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-1c1b18?logo=mysql&logoColor=4cbf03">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1c1b18?logo=javascript&logoColor=4cbf03">
+  <img alt="macOS" src="https://img.shields.io/badge/macOS-1c1b18?logo=apple&logoColor=4cbf03">
 </p>
 
 Hi, I'm **Kelvin**. I'm a **Web Developer and Data Analyst** working with **automation and AI** in Mogi das Cruzes, Brazil, at **Efeito Code**. I also build native macOS apps and game server plugins.
