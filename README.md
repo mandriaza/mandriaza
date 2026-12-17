@@ -14,6 +14,11 @@
 
 Olá, eu sou o **Kelvin**. Sou **Desenvolvedor Web, Analista de Dados e Engenheiro de IA**, em Mogi das Cruzes (SP), pela **Efeito Code**. Também construo apps nativos para macOS e plugins de servidor.
 
+- 🎓 Cursando **Tecnologia em Inteligência Artificial** no Centro Universitário Braz Cubas (2026–2028)
+- 🎓 Formado em **Sistemas para Internet** (FMU) e **Técnico em Informática** (Senac)
+- 🏅 4 certificações em **IA e Engenharia de Prompt** (Cruzeiro do Sul Virtual, 2026)
+- 🌎 Inglês avançado
+
 ## Projetos em destaque
 
 ### [FileDiet](https://github.com/mandriaza/FileDiet)
