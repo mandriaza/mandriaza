@@ -14,6 +14,8 @@
 
 Hi, I'm **Kelvin**. I'm a **Web Developer, Data Analyst and AI Engineer** in Mogi das Cruzes, Brazil, at **Efeito Code**. I also build native macOS apps and game server plugins.
 
+- 💼 **Director of Marketing and Development** at Efeito Code since 2019
+- 💼 Before: Technology and Marketing Manager (Autenticatto), Mid-level Systems Analyst (Gimba) and Marketing (Agência FWD)
 - 🎓 Studying **Technology in Artificial Intelligence** at Centro Universitário Braz Cubas (2026–2028)
 - 🎓 Graduate in **Web Systems** (FMU) and **Technical degree in Computing** (Senac)
 - 🏅 4 certifications in **AI and Prompt Engineering** (Cruzeiro do Sul Virtual, 2026)
