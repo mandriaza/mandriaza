@@ -32,8 +32,21 @@ Conjunto de plugins em C# para servidores de Rust com Carbon: kits, menu do serv
 - **IA:** engenharia de IA e automações com IA
 - **Também:** apps nativos em Swift e plugins de servidor em C# (Carbon / Rust)
 
+## Experiência
+
+- **Diretor de Marketing e Desenvolvimento**, Efeito Code (2019 – hoje): integração entre estratégia, tecnologia e negócios, gestão de projetos e soluções digitais.
+- **Gerente de Tecnologia e Marketing**, Autenticatto Arquitetura (2024 – 2025): site institucional em WordPress, infraestrutura web, performance e SEO técnico.
+- **Analista de Sistemas Pleno**, Gimba (2020): interfaces responsivas com HTML, CSS, JavaScript e PHP.
+
+## Formação
+
+- **CST em Inteligência Artificial**, Centro Universitário Braz Cubas (2026 – 2028, cursando)
+- **CST em Sistemas para Internet**, Centro Universitário FMU | FIAM-FAAM (2018 – 2019)
+- **Técnico em Informática**, Senac São Paulo (2015 – 2017)
+
 ## Em andamento
 
+- Graduação em Inteligência Artificial
 - Evolução do FileDiet e do BarStats
 - Suíte Cobalt: plugins de servidor com editor completo dentro do jogo
 
