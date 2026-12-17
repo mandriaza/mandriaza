@@ -12,7 +12,7 @@
   <img alt="macOS" src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white">
 </p>
 
-Olá, eu sou o **Kelvin**. Sou **Desenvolvedor Web, Analista de Dados e Engenheiro de IA**, em Mogi das Cruzes (SP), pela **Efeito Code**. Também construo apps nativos para macOS e plugins de servidor.
+Olá, eu sou o **Kelvin**. Sou **Desenvolvedor Web e Analista de Dados**, trabalho com **automações e IA**, em Mogi das Cruzes (SP), pela **Efeito Code**. Também construo apps nativos para macOS e plugins de servidor.
 
 - 💼 **Diretor de Marketing e Desenvolvimento** na Efeito Code desde 2019
 - 💼 Antes: Gerente de Tecnologia e Marketing (Autenticatto), Analista de Sistemas Pleno (Gimba) e Marketing (Agência FWD)
@@ -36,7 +36,7 @@ Conjunto de plugins em C# para servidores de Rust com Carbon: kits, menu do serv
 
 - **Web:** WordPress, PHP, MySQL, JavaScript
 - **Dados:** Data Analytics e automações
-- **IA:** engenharia de IA e automações com IA
+- **IA:** automações com IA e engenharia de prompt (graduação em IA em andamento)
 - **Também:** apps nativos em Swift e plugins de servidor em C# (Carbon / Rust)
 
 ## Experiência

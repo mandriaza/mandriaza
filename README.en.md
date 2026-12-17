@@ -12,7 +12,7 @@
   <img alt="macOS" src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white">
 </p>
 
-Hi, I'm **Kelvin**. I'm a **Web Developer, Data Analyst and AI Engineer** in Mogi das Cruzes, Brazil, at **Efeito Code**. I also build native macOS apps and game server plugins.
+Hi, I'm **Kelvin**. I'm a **Web Developer and Data Analyst** working with **automation and AI** in Mogi das Cruzes, Brazil, at **Efeito Code**. I also build native macOS apps and game server plugins.
 
 - 💼 **Director of Marketing and Development** at Efeito Code since 2019
 - 💼 Before: Technology and Marketing Manager (Autenticatto), Mid-level Systems Analyst (Gimba) and Marketing (Agência FWD)
@@ -36,7 +36,7 @@ A set of C# plugins for Rust servers running Carbon: kits, server menu, URL imag
 
 - **Web:** WordPress, PHP, MySQL, JavaScript
 - **Data:** Data Analytics and automation
-- **AI:** AI engineering and AI-powered automation
+- **AI:** AI-powered automation and prompt engineering (AI degree in progress)
 - **Also:** native Swift apps and C# server plugins (Carbon / Rust)
 
 ## Experience
