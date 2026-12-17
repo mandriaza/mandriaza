@@ -1,6 +1,6 @@
 [Português](README.md) | **English**
 
-<p align="center"><img src="docs/banner.svg" alt="Kelvin Mandriaza"></p>
+<p align="center"><img src="docs/banner-v2.svg" alt="Kelvin Mandriaza"></p>
 
 <p align="center">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white">
