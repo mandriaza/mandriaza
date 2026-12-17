@@ -5,6 +5,7 @@
 <p align="center">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white">
   <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white">
+  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white">
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white">
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
@@ -26,12 +27,16 @@ Conjunto de plugins em C# para servidores de Rust com Carbon: kits, menu do serv
 
 ## Stack
 
-- **Web:** PHP, MySQL, JavaScript
-- **Dados:** análise de dados
-- **IA:** engenharia de IA
+- **Web:** WordPress, PHP, MySQL, JavaScript
+- **Dados:** Data Analytics e automações
+- **IA:** engenharia de IA e automações com IA
 - **Também:** apps nativos em Swift e plugins de servidor em C# (Carbon / Rust)
 
 ## Em andamento
 
 - Evolução do FileDiet e do BarStats
 - Suíte Cobalt: plugins de servidor com editor completo dentro do jogo
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/kelvin-mandriaza-7323a1286/)

@@ -5,6 +5,7 @@
 <p align="center">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white">
   <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white">
+  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white">
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white">
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
@@ -26,12 +27,16 @@ A set of C# plugins for Rust servers running Carbon: kits, server menu, URL imag
 
 ## Stack
 
-- **Web:** PHP, MySQL, JavaScript
-- **Data:** data analysis
-- **AI:** AI engineering
+- **Web:** WordPress, PHP, MySQL, JavaScript
+- **Data:** Data Analytics and automation
+- **AI:** AI engineering and AI-powered automation
 - **Also:** native Swift apps and C# server plugins (Carbon / Rust)
 
 ## Currently working on
 
 - Improving FileDiet and BarStats
 - Cobalt Suite: server plugins with a full in-game editor
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/kelvin-mandriaza-7323a1286/)
