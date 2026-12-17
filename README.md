@@ -19,7 +19,7 @@ Olá, eu sou o **Kelvin**. Sou **Desenvolvedor Web e Analista de Dados**, trabal
 - 🎓 Cursando **Tecnologia em Inteligência Artificial** no Centro Universitário Braz Cubas (2026–2028)
 - 🎓 Formado em **Sistemas para Internet** (FMU) e **Técnico em Informática** (Senac)
 - 🏅 4 certificações em **IA e Engenharia de Prompt** (Cruzeiro do Sul Virtual, 2026)
-- 🌎 Inglês avançado, com intercâmbio em Santa Barbara, Califórnia (EUA)
+- 🌎 Inglês avançado, com intercâmbio e certificado do **Santa Barbara City College (SBCC)**, Califórnia (EUA)
 
 ## Projetos em destaque
 
@@ -55,7 +55,9 @@ Conjunto de plugins em C# para servidores de Rust com Carbon: kits, menu do serv
 
 ## Certificações
 
-Todas emitidas pela **Cruzeiro do Sul Virtual** em ago/2026:
+- **English Proficiency**, Santa Barbara City College (SBCC), Santa Barbara, CA, EUA (2014)
+
+IA e Engenharia de Prompt, emitidas pela **Cruzeiro do Sul Virtual** em ago/2026:
 
 - Mestre em Engenharia de Prompt e Colaboração com IA
 - Arquiteto de IA e Responsabilidade Digital
@@ -69,7 +71,7 @@ Todas emitidas pela **Cruzeiro do Sul Virtual** em ago/2026:
 ## Idiomas
 
 - **Português:** nativo
-- **Inglês:** avançado, com intercâmbio no Santa Barbara City College, em Santa Barbara, CA (EUA), em 2014
+- **Inglês:** avançado, com intercâmbio e certificado de proficiência pelo Santa Barbara City College (SBCC), em Santa Barbara, CA (EUA), em 2014
 
 ## Em andamento
 
