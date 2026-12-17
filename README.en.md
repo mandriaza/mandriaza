@@ -36,13 +36,27 @@ A set of C# plugins for Rust servers running Carbon: kits, server menu, URL imag
 
 - **Director of Marketing and Development**, Efeito Code (2019 – present): bridging strategy, technology and business, project management and digital solutions.
 - **Technology and Marketing Manager**, Autenticatto Arquitetura (2024 – 2025): WordPress corporate site, web infrastructure, performance and technical SEO.
-- **Mid-level Systems Analyst**, Gimba (2020): responsive interfaces with HTML, CSS, JavaScript and PHP.
+- **Mid-level Systems Analyst**, Gimba (2020): responsive interfaces with HTML, CSS, JavaScript and PHP, performance tuning and bug fixing.
+- **Marketing Intern**, Agência FWD (2018): websites, social media assets and videos using Photoshop, Illustrator, Premiere Pro and After Effects.
 
 ## Education
 
 - **B.S. (technology program) in Artificial Intelligence**, Centro Universitário Braz Cubas (2026 – 2028, in progress)
 - **B.S. (technology program) in Web Systems**, Centro Universitário FMU | FIAM-FAAM (2018 – 2019)
 - **Technical degree in Computing**, Senac São Paulo (2015 – 2017)
+
+## Certifications
+
+All issued by **Cruzeiro do Sul Virtual** in Aug 2026:
+
+- Master in Prompt Engineering and AI Collaboration
+- AI Architect and Digital Responsibility
+- Specialist in Digital Strategy and Ethics
+- Specialist in Assisted Writing
+
+## Skills
+
+`WordPress` `PHP` `MySQL` `JavaScript` `HTML` `CSS` `Technical SEO` `Web performance` `Data Analytics` `Automation` `Prompt engineering` `Digital marketing` `Project management` `Photoshop` `Illustrator` `Premiere Pro` `After Effects`
 
 ## Currently working on
 

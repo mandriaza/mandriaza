@@ -36,13 +36,27 @@ Conjunto de plugins em C# para servidores de Rust com Carbon: kits, menu do serv
 
 - **Diretor de Marketing e Desenvolvimento**, Efeito Code (2019 – hoje): integração entre estratégia, tecnologia e negócios, gestão de projetos e soluções digitais.
 - **Gerente de Tecnologia e Marketing**, Autenticatto Arquitetura (2024 – 2025): site institucional em WordPress, infraestrutura web, performance e SEO técnico.
-- **Analista de Sistemas Pleno**, Gimba (2020): interfaces responsivas com HTML, CSS, JavaScript e PHP.
+- **Analista de Sistemas Pleno**, Gimba (2020): interfaces responsivas com HTML, CSS, JavaScript e PHP, otimização de desempenho e correção de bugs.
+- **Estagiário de Marketing**, Agência FWD (2018): sites, peças para redes sociais e vídeos com Photoshop, Illustrator, Premiere Pro e After Effects.
 
 ## Formação
 
 - **CST em Inteligência Artificial**, Centro Universitário Braz Cubas (2026 – 2028, cursando)
 - **CST em Sistemas para Internet**, Centro Universitário FMU | FIAM-FAAM (2018 – 2019)
 - **Técnico em Informática**, Senac São Paulo (2015 – 2017)
+
+## Certificações
+
+Todas emitidas pela **Cruzeiro do Sul Virtual** em ago/2026:
+
+- Mestre em Engenharia de Prompt e Colaboração com IA
+- Arquiteto de IA e Responsabilidade Digital
+- Especialista em Estratégia e Ética Digital
+- Especialista em Escrita Assistida
+
+## Habilidades
+
+`WordPress` `PHP` `MySQL` `JavaScript` `HTML` `CSS` `SEO técnico` `Performance web` `Data Analytics` `Automações` `Engenharia de Prompt` `Marketing digital` `Gestão de projetos` `Photoshop` `Illustrator` `Premiere Pro` `After Effects`
 
 ## Em andamento
 
