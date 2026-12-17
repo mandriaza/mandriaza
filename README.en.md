@@ -1,0 +1,36 @@
+[Português](README.md) | **English**
+
+<p align="center"><img src="docs/banner.svg" alt="Kelvin Mandriaza"></p>
+
+<p align="center">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
+  <img alt="macOS" src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white">
+</p>
+
+Hi, I'm **Kelvin**. I build software in Mogi das Cruzes, Brazil, at **Efeito Code**: native macOS apps, game server plugins and web systems with data analysis.
+
+## Featured projects
+
+### [FileDiet](https://github.com/mandriaza/FileDiet)
+Native macOS app that frees up space and keeps your Mac healthy, safely: system cleanup, uninstaller, large files, duplicates, disk map, login items, maintenance, privacy, security and app updates. Built with Swift.
+
+### [BarStats](https://github.com/mandriaza/BarStats)
+CPU, GPU, memory pressure and network monitor for the macOS menu bar, as text or mini gauges. Built with Swift.
+
+### Cobalt Suite (in progress)
+A set of C# plugins for Rust servers running Carbon: kits, server menu, URL image library and HUD, all with in-game interfaces, in Portuguese and English, with server performance in mind. The code is private for now.
+
+## Stack
+
+- **Native apps:** Swift
+- **Server plugins:** C# (Carbon / Rust)
+- **Web and data:** PHP, MySQL, JavaScript, data analysis
+
+## Currently working on
+
+- Improving FileDiet and BarStats
+- Cobalt Suite: server plugins with a full in-game editor
